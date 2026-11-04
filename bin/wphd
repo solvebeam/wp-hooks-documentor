@@ -35,7 +35,7 @@ use Symfony\Component\Console\Output\StreamOutput;
 use Symfony\Component\Console\Style\SymfonyStyle;
 use Symfony\Component\Finder\Finder;
 
-$application = new Application( 'SolveBeam WordPress Hooks Documentor', '1.1.1' );
+$application = new Application( 'SolveBeam WordPress Hooks Documentor', '1.5.2' );
 
 $application->register( 'parse' )
 	->addArgument( 'source', InputArgument::REQUIRED, 'Directory to scan for hooks extraction.' )
